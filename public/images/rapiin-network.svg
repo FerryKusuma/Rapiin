@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none">
+  <defs>
+    <radialGradient id="glow-a" cx="0" cy="0" r="1" gradientTransform="matrix(590 420 -380 534 400 465)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#172C29" stop-opacity=".52"/>
+      <stop offset="1" stop-color="#172C29" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-b" cx="0" cy="0" r="1" gradientTransform="matrix(500 300 -300 500 1240 360)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#233746" stop-opacity=".32"/>
+      <stop offset="1" stop-color="#233746" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="line" x1="180" x2="1450" y1="780" y2="200" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#B9E6CE" stop-opacity="0"/>
+      <stop offset=".48" stop-color="#B9E6CE" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#B9E6CE" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="blur" width="1.5" height="1.5" x="-.25" y="-.25">
+      <feGaussianBlur stdDeviation="30"/>
+    </filter>
+  </defs>
+  <path fill="#080A0B" d="M0 0h1600v1000H0z"/>
+  <path fill="url(#glow-a)" d="M0 0h1600v1000H0z"/>
+  <path fill="url(#glow-b)" d="M0 0h1600v1000H0z"/>
+  <g stroke="url(#line)" stroke-width="1" opacity=".58">
+    <path d="m720 760 120-145 145 80 145-220 160 100 130-220"/>
+    <path d="m700 910 160-210 150 90 150-250 150 120 170-240"/>
+    <path d="m690 440 150 140 170-120 170 150 180-180 150 120"/>
+    <path d="m850 850 60-375 150 65 90 260 130-380 110 40"/>
+    <path d="m1030 150 25 380 170 45 85 235"/>
+  </g>
+  <g fill="#B9E6CE" opacity=".62">
+    <circle cx="720" cy="760" r="3"/><circle cx="840" cy="615" r="3"/><circle cx="985" cy="695" r="4"/>
+    <circle cx="1130" cy="475" r="3"/><circle cx="1290" cy="575" r="4"/><circle cx="1420" cy="355" r="3"/>
+    <circle cx="690" cy="440" r="3"/><circle cx="840" cy="580" r="3"/><circle cx="1010" cy="460" r="3"/>
+    <circle cx="1180" cy="610" r="4"/><circle cx="1360" cy="430" r="3"/><circle cx="1510" cy="550" r="3"/>
+  </g>
+  <g fill="#B9E6CE" filter="url(#blur)" opacity=".22">
+    <circle cx="985" cy="695" r="16"/><circle cx="1420" cy="355" r="14"/>
+  </g>
+</svg>
